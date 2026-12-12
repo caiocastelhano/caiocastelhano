@@ -2,7 +2,7 @@
 
 Desenvolvedor full-stack com foco em Ruby on Rails e Next.js. Crio aplicações e sites do zero ao deploy. Antes de programar, trabalhei mais de dez anos com redes sociais.
 
-[Portfólio](https://caiocastelhano.com.br) · [LinkedIn](https://linkedin.com/in/caio-castelhano) · [E-mail](mailto:castelhanoc@gmail.com) · [English](#english)
+[Portfólio](https://caiocastelhano.com.br) · [LinkedIn](https://linkedin.com/in/caio-castelhano) · [E-mail](mailto:castelhanoc@gmail.com)
 
 ## O que eu faço
 
